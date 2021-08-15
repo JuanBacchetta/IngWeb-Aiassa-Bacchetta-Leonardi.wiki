@@ -4,7 +4,8 @@ Integrantes: Aiassa Alejandro, Bacchetta Juan, Leonardi Gaston
 Repositorio: https://github.com/JuanBacchetta/Ing.Web--Aiassa-Bacchetta-Leonardi.git
 
 ## 2.Idea de página web:
-Página de compra (y posible alquiler estilo biblioteca) de libros, donde habrá filtros según el género literario (Narrativo, Lírico, Dramático, Didáctico) y los respectivos subgéneros de los libros. También se contempla una sección en la página de cada libro en el cual se podrán hacer preguntas/consultas sobre el mismo y responder a las mismas (se tiene pensado una restricción a quien es capaz de responder según si ya compro/alquilo el libro).
+Página de compra de libros, donde habrá filtros según el género literario (Narrativo, Lírico, Dramático, Didáctico) y los respectivos subgéneros de los libros. También se contempla una sección en la página de cada libro en el cual se podrán hacer preguntas/consultas sobre el mismo y responder a las mismas (se tiene pensado una restricción a quien es capaz de responder, según si ya compro el libro).
+
 
 ## 3.Revisión de las páginas web creadas el año anterior:
 ### Leelo:
