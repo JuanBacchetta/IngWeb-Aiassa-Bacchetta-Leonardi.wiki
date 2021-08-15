@@ -7,6 +7,7 @@ Repositorio: https://github.com/JuanBacchetta/Ing.Web--Aiassa-Bacchetta-Leonardi
 Página de compra/venta de libros (estilo mercadolibre), donde habrá filtros según el género literario (Narrativo, Lírico, Dramático, Didáctico) y los respectivos subgéneros de los libros. También se contempla una sección en la página de cada publicación en la cual se podrán hacer preguntas/consultas al creador de la publicación.
 Se debe pedir al usuario un registro lo mas básico posible cuando desee comprar un libro donde se le solicitará nombre de usuario, email (para verificar cuenta y enviar notificaciones sobre compras), contraseña (2 veces para confirmarla).
 Al realizar la compra se pedirá también que se complete un formulario de información necesaria para la facturación de la compra (tales como Nombre y apellido, Nro de tarjeta + nro de seguridad si se paga con crédito/debito, Localidad, Dirección, DNI).
+
 El sitio cuenta además con una cartera virtual, a la que se le podrá añadir fondos de diferentes formas (tarjetas de crédito/debito, cargas de servicios como mercadopago/pagofacil/Rapipago/Ualá). Esto es para facilitar la compra a personas tales como un adolescente o adulto joven que aun no hayan conseguido una tarjeta.
 Por otra parte, se plantea un sistema de calificación divido en 2 segmentos:
 -    Cada publicación de un usuario tiene un rating propio que va de 1 a 5 el cual pueden puntuar aquellas personas que hayan hecho una compra.
