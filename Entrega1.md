@@ -26,8 +26,8 @@ Ventajas:
 Desventajas:
 
 * Debido a su gran versatilidad al permitir vender diferentes artículos, no cuenta con filtros extensivos para ayudar a la búsqueda de algo en particular.
-* No posee una cartera virtual.
-* 
+* No se puede modificar la plataforma, se pueden publicar imágenes y una descripción del articulo pero nada mas.
+* No hay relaciones a largo plazo con los clientes, los listados se enfocan en los productos que ofrecen y no en las empresas que los ofrecen.
 
 ### - Cúspide.
 Ventajas:
