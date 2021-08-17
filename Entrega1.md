@@ -60,74 +60,80 @@ Desventajas:
 ### - Librerías.
 
 Ventajas:
+
 * Permite realizar llamadas al local para averiguar si posee el libro previamente.
 * Adquisición inmediata.
 * Permita la reserva de libros para un usuario en particular.
 
 Desventajas:
+
 * Necesidad de presencialidad para la compra de libros.
 * Tiene poca variedad de libros en comparación a otras entidades.
 * El usuario necesita saber el libro que quiere comprar.
 
-- Bibliotecas.
+### - Bibliotecas.
 
 Ventajas:
+
 * Mucha Variedad de géneros y subgéneros de libros.
 * Permite el préstamo de libros.
 * En la mayoría de los casos, la biblioteca posee un lugar de lectura, en el cual las personas pueden leer sus libros.
 
 Desventajas:
+
 * No permite el pago por medio de tarjeta de crédito.
 * Dificultad a la hora de encontrar los libros requeridos.
 * Posibilidad que todos los libros ya hayan sido retirados o reservados.
 
-- Ferias.
-
+### - Ferias.
 Ventajas:
+
 * Mucha variedad de libros de todo tipo de género.
 * Mucha cantidad de descuentos en la compra de libros.
 * Posibilidad de conseguir un libro que esta sin stock en otras entidades.
 
 Desventajas:
+
 * No permite la compra de libros mediante tarjeta de crédito.
 * Ambiente muy transcurrido por muchas personas.
 * Dificultad a la hora de seleccionar un libro, por la cantidad de opciones que ofrece la feria.
 
 
-## 3. Identificación de usuarios:
+# 3. Identificación de usuarios:
 
-Clases de usuarios:
+## Clases de usuarios:
  
-Administrador: Encargado de la administración de la pagina.
-Usuario: Persona/Local que puede vender/comprar libros mediante el sitio.
+### Administrador: Encargado de la administración de la pagina.
+### Usuario: Persona/Local que puede vender/comprar libros mediante el sitio.
 
-Perfiles de usuarios:
-Usuario 1:
+## Perfiles de usuarios:
+
+### Usuario 1:
 
 Nombre: JuanBacchetta
 E-Mail: juaniba99@gmail.com
 Contraseña: 12344321
 Detalle: Persona que interesada en la compra de un libro especifico y busca comprarlo a través del sitio web.
 
-Usuario 2:
+### Usuario 2:
 
 Nombre: killster47
 E-Mail: killster47@gmail.com
 Contraseña: excomulgado88
 Detalle: Persona interesada en vender libros viejos que tiene en su posesión. 
 
-Usuario 3:
+### Usuario 3:
 
 Nombre: FaberLibros
 E-Mail: FaberLibros@gmail.com
 Contraseña: Faber123
 Detalle: Local dedicado a la venta de libros de diferentes géneros.
 
-## 4. Escenarios de uso: 
+# 4. Escenarios de uso: 
 Detallar los 3 escenarios de uso principales, explicando la necesidad/motivación del usuario, y los pasos para resolver dicha necesidad usando el sitio.
 
-1er Escenario:
+## 1er Escenario:
 
-2do Escenario:
+## 2do Escenario:
 
-3er Escenario:
+## 3er Escenario:
