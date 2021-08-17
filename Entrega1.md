@@ -18,40 +18,46 @@ Listar qué alternativas a este proyecto existen. Estas alternativas pueden ser 
 
 ### - Mercado Libre.
 Ventajas:
+
 * Mucha Variedad de artículos en general.
 * Permite ver la información sobre la reputación relacionado venta del usuario.
 * Existe niveles determinados por la pagina a partir de la cantidad de compras realizadas en el sitio, a partir de esto se ofrecen beneficios, dependiendo del nivel del usuario.
 
 Desventajas:
+
 * Debido a su gran versatilidad al permitir vender diferentes artículos, no cuenta con filtros extensivos para ayudar a la búsqueda de algo en particular.
 * No posee una cartera virtual.
 * 
 
-- Cúspide.
+### - Cúspide.
 Ventajas:
+
 * A partir de la compra de libros por medio de una tarjeta vinculada al local se otorgan puntos al comprador, los cuales pueden ser cajeados por algún libro.
 * Esta bien detallada la información de los distintos locales adheridos que posee en las diferentes localidades.
 * Posee una buena clasificación de libros dependiendo los temas o subtemas.
 
 Desventajas:
+
 * No existe interacciones entre usuarios de la pagina web.
 * Dependencia de locales adheridos para la venta de libros.
 * Para acceder a beneficios o canjes se necesita tener la tarjeta del local.
 
-- Buscalibre.
+### - Buscalibre.
 Ventajas:
+
 * Permite visualizar la clasificación de los libros disponibles.
 * Permite cambiar la nacionalidad el usuario y de esta manera las formas de envió y los libros que están disponibles en ese país.
 * Permite leer parte de algunos libros; y si te interesa podes proceder a comprar el mismo.
 
 Desventajas:
+
 * La interfaz no acapara a las necesidades de clasificación de los distintos géneros o subgéneros de libros.
 * La pagina web posee demasiadas imágenes y muy poco texto.
 * Los usuarios que realizan comentarios no poseen una reputación, por lo cual no sabemos si son personas que compran ocasionalmente libros o están comprando activamente en la pagina.
 
-Competencia Offline:
+## Competencia Offline:
 
-- Librerías.
+### - Librerías.
 
 Ventajas:
 * Permite realizar llamadas al local para averiguar si posee el libro previamente.
