@@ -103,37 +103,49 @@ Desventajas:
 
 ## Clases de usuarios:
  
-### Administrador: Encargado de la administración de la pagina.
-### Usuario: Persona/Local que puede vender/comprar libros mediante el sitio.
+### Administrador: 
+Encargado de la administración de la pagina.
+### Usuario: 
+Persona/Local que puede vender/comprar libros mediante el sitio.
 
 ## Perfiles de usuarios:
 
 ### Usuario 1:
 
 Nombre: JuanBacchetta
+
 E-Mail: juaniba99@gmail.com
+
 Contraseña: 12344321
+
 Detalle: Persona que interesada en la compra de un libro especifico y busca comprarlo a través del sitio web.
 
 ### Usuario 2:
 
 Nombre: killster47
+
 E-Mail: killster47@gmail.com
+
 Contraseña: excomulgado88
+
 Detalle: Persona interesada en vender libros viejos que tiene en su posesión. 
 
 ### Usuario 3:
 
 Nombre: FaberLibros
+
 E-Mail: FaberLibros@gmail.com
+
 Contraseña: Faber123
+
 Detalle: Local dedicado a la venta de libros de diferentes géneros.
+
 
 # 4. Escenarios de uso: 
 Detallar los 3 escenarios de uso principales, explicando la necesidad/motivación del usuario, y los pasos para resolver dicha necesidad usando el sitio.
 
-## 1er Escenario:
+### 1er Escenario:
 
-## 2do Escenario:
+### 2do Escenario:
 
-## 3er Escenario:
+### 3er Escenario:
