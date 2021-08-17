@@ -1,4 +1,4 @@
-## 1. Justificación del Proyecto: 
+# 1. Justificación del Proyecto: 
 
 El proyecto trata sobre la creación de un sitio web de compra/venta de libros entre los usuarios de la página.
 
@@ -11,12 +11,12 @@ La motivación para realizar este proyecto surge en base a una investigación qu
 Por estos motivos esperamos que nuestra página sea capaz de brindar un entorno a la gente donde puedan conseguir aquellos libros que buscan o vender aquellos que ya han leído o simplemente no quieran en su posesión, proporcionando las clasificaciones y filtros necesarios para facilitar su búsqueda.
 
 
-## 2. Análisis competitivo: 
+# 2. Análisis competitivo: 
 Listar qué alternativas a este proyecto existen. Estas alternativas pueden ser Online/Offline, se deben indicar 3 o 4 alternativas de cada tipo, y de cada una dar 3 ventajas y 3 desventajas.
 
-# Competencias Online:
+## Competencias Online:
 
-- Mercado Libre.
+### - Mercado Libre.
 Ventajas:
 * Mucha Variedad de artículos en general.
 * Permite ver la información sobre la reputación relacionado venta del usuario.
