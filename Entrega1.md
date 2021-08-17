@@ -150,9 +150,12 @@ La motivación de este escenario es la necesidad de un usuario de vender un libr
 
 Pasos:
 
-1- La persona va a la sección de catalogo y clickea en el botón "Agregar un libro a vender"
+1- La persona va a la sección de catalogo y clickea en el botón "Agregar un libro a vender".
+
 2- El sistema envía un formulario el cual se debe rellenar con las características del libro y las distintas formas de pago/envio que se tendrán en cuenta.
+
 3- La persona decide publicar el libro con las características rellenadas anteriormente.
+
 4- El libro se publica en la pagina web y esta disponible para la compra.
 
 ### 2do Escenario: "Compra de un libro"
@@ -162,10 +165,15 @@ La motivación de este escenario es la necesidad de compra de un libro por parte
 Pasos:
 
 1- El usuario se dirige a la sección de catalogo.
+
 2- El usuario selecciona los filtros y/o introduce el titulo del libro que requiere comprar.
+
 3- El usuario selecciona el libro correspondiente.
+
 4- El usuario introduce la forma de pago y la forma de envió que quiere.
+
 5- El usuario confirma el pedido.
+
 6- El sistema acepta el pedido.
 
 ### 3er Escenario: "Cancelar un pedido"
@@ -175,9 +183,14 @@ La motivación de este escenario es la necesidad de cancelar un pedido realizado
 Pasos: 
 
 1- El usuario entra en la sección de pedidos realizados.
+
 2- El usuario entra en el pedido correspondiente.
+
 3- El usuario selecciona la opción de cancelar pedido.
+
 4- El sistema a través de esta solicitud verifica que el libro no haya sido enviado aun.
+
 5- Si no ha sido enviado se da como valido la cancelación del pedido y se reintegra el pago en la cuenta del usuario.
+
 6- Si el libro ya ha salido del local se da el siguiente mensaje al usuario: "Ya no es posible cancelar el pedido". 
 
